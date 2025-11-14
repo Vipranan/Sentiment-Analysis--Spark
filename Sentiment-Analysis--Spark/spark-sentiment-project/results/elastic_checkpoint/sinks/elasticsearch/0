@@ -1,0 +1,9 @@
+v1
+{"taskId":0,"execTimeMillis":1762509527997,"resource":"sentiment_stream/tweet","records":206908}
+{"taskId":1,"execTimeMillis":1762509527998,"resource":"sentiment_stream/tweet","records":206925}
+{"taskId":2,"execTimeMillis":1762509527998,"resource":"sentiment_stream/tweet","records":206633}
+{"taskId":3,"execTimeMillis":1762509528007,"resource":"sentiment_stream/tweet","records":206608}
+{"taskId":4,"execTimeMillis":1762509527998,"resource":"sentiment_stream/tweet","records":206859}
+{"taskId":5,"execTimeMillis":1762509527998,"resource":"sentiment_stream/tweet","records":207752}
+{"taskId":6,"execTimeMillis":1762509527998,"resource":"sentiment_stream/tweet","records":207136}
+{"taskId":7,"execTimeMillis":1762509527998,"resource":"sentiment_stream/tweet","records":151185}

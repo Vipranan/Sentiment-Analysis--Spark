@@ -1,0 +1,3 @@
+v1
+{"path":"file:///Users/nancypravin/Desktop/tact/Sentiment-Analysis--Spark/spark-sentiment-project/data/new_tweets.csv","timestamp":1762491609366,"batchId":0}
+{"path":"file:///Users/nancypravin/Desktop/tact/Sentiment-Analysis--Spark/spark-sentiment-project/data/sentiment140.csv","timestamp":1762492331488,"batchId":0}

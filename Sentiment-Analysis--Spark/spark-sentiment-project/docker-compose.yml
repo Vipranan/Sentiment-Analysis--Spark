@@ -1,0 +1,31 @@
+# This is a "blueprint" for Docker.
+# It tells Docker to start two "services":
+# 1. "elasticsearch": Our database
+# 2. "kibana": Our dashboard tool
+
+version: '3.8'
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:7.17.0
+    container_name: elasticsearch
+    environment:
+      - discovery.type=single-node
+      - "ES_JAVA_OPTS=-Xms1g -Xmx1g" # Give it 1GB of RAM
+    ports:
+      - "9200:9200" # This "opens" the database port
+    networks:
+      - elastic
+
+  kibana:
+    image: docker.elastic.co/kibana/kibana:7.17.0
+    container_name: kibana
+    ports:
+      - "5601:5601" # This "opens" the dashboard port
+    depends_on:
+      - elasticsearch # Don't start until elasticsearch is ready
+    networks:
+      - elastic
+
+networks:
+  elastic:
+    driver: bridge
